@@ -58,6 +58,8 @@ h1, h2, h3 { line-height: 1.1; margin: 0; }
 .btn-light { background: var(--card); color: var(--ink); }
 .btn-light:hover { color: var(--ink); background: #FFFFFF; box-shadow: 0 4px 14px rgba(30,50,110,0.12); }
 .soon { font-size: 15px; color: var(--muted); }
+a.soon { font-weight: 600; color: var(--primary); text-decoration: none; }
+a.soon:hover { text-decoration: underline; }
 
 .collage { position: relative; height: 420px; }
 .collage .card { position: absolute; background: var(--card); padding: 7px; border-radius: 28px; box-shadow: 0 16px 34px rgba(30,50,110,0.16); }
