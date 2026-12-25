@@ -143,3 +143,19 @@ section { padding: 80px 0; }
   section { padding: 56px 0; }
   .panel { padding: 24px; }
 }
+
+/* App Store badge: Apple's artwork, unmodified, with clear space around it (Apple's guidelines). */
+.store-badge { display: inline-block; line-height: 0; padding: 4px 0; }
+.store-badge img { height: 54px; width: auto; }
+.store-note { margin: 14px 0 0; font-size: 15px; color: var(--muted); }
+
+/* Get Freezie: badge plus a QR code for people browsing on a computer. */
+.get { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 40px 48px; border-radius: 32px; background: var(--primary-soft, #EEF2FF); }
+.get h2 { margin: 0 0 8px; }
+.get p { margin: 0 0 20px; max-width: 520px; }
+.get-qr { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; font-size: 14px; color: var(--muted); max-width: 180px; }
+.get-qr img { background: #FFFFFF; padding: 10px; border-radius: 16px; }
+@media (max-width: 760px) {
+  .get { padding: 32px 24px; }
+  .get-qr { display: none; } /* On a phone, the badge is the way in. */
+}
